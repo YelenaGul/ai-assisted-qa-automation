@@ -1,9 +1,9 @@
 name: Playwright CI
 
 on:
-  schedule:
+  
     # Weekdays at 06:00 UTC. GitHub Actions cron is UTC.
-    - cron: "0 6 * * 1-5"
+    
   workflow_dispatch:
     inputs:
       suite:
